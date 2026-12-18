@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "b3f89ba161746c5fb46f8fd640ff6b4640f499f0",
+    "author": "Ralf Herold <ralf.herold@gmx.net>",
+    "time": "2026-12-18T06:18:46Z",
+    "files": 1,
+    "merge": false,
+    "message": "prepare release\n"
+  },
+  "repo": "https://github.com/ropensci/nodbi",
+  "pkg": "nodbi",
+  "time": "2026-12-18T08:23:27Z"
+}
